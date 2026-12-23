@@ -166,8 +166,20 @@
     for (var i = 0; i < settings.hidden.length; i++) if (settings.hidden[i] && t.indexOf(settings.hidden[i]) >= 0) return false;
     return true;
   }
+  // Only today's films are shown. If nothing is on today, the guide shows the next day that has films.
+  function activeDate() {
+    var today = londonDate(), next = "";
+    for (var i = 0; i < films.length; i++) {
+      var d = films[i].dates || [];
+      if (d.indexOf(today) >= 0) return today;
+      for (var k = 0; k < d.length; k++) if (d[k] > today && (!next || d[k] < next)) next = d[k];
+    }
+    return next;
+  }
+  var shownDate = "";
   function render(keepId) {
-    var list = films.filter(isShown);
+    shownDate = activeDate();
+    var list = films.filter(isShown).filter(function (f) { return !shownDate || (f.dates || []).indexOf(shownDate) >= 0; });
     track.textContent = ""; slides = [];
     if (!list.length) { empty.style.display = "block"; empty.textContent = films.length ? "No films to show." : "No film information yet."; updateCount(); return; }
     empty.style.display = "none";
@@ -308,6 +320,9 @@
   document.addEventListener("visibilitychange", function () { if (!document.hidden) keepAwake(); });
 
   loadSettings(); load(); keepAwake();
+  setInterval(function () {            // a new day: switch to the new day's films
+    if (films.length && activeDate() !== shownDate) render(slides[cur] && slides[cur].id);
+  }, 60 * 1000);
   setInterval(load, 30 * 60 * 1000);
   setInterval(loadSettings, 10 * 60 * 1000);
 })();
