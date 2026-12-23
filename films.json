@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T12:31:18+00:00",
+ "generated": "2026-12-23T12:36:35+00:00",
  "source": "https://www.stationcinema.com/whatson",
  "films": [
   {
@@ -78,29 +78,6 @@
    "cast_source": ""
   },
   {
-   "id": "112582",
-   "title": "THE ANGRY BIRDS MOVIE 3",
-   "url": "https://www.stationcinema.com/event/112582",
-   "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
-   "rating": "U",
-   "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
-   "runtime": 98,
-   "dates": [
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem. The previous two films together earned more than $500 million worldwide, proving the mischievous birds still have plenty of box-office firepower.",
-   "genre": "Animation",
-   "cast": [],
-   "director": "",
-   "cast_source": ""
-  },
-  {
    "id": "100429",
    "title": "The Cat In The Hat",
    "url": "https://www.stationcinema.com/event/100429",
@@ -113,6 +90,28 @@
    ],
    "description": "Meet the Cat In The Hat you don’t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme. Doing what he does best, the Cat – voiced by Bill Hader – spreads joy to kids in his hilarious, signature, and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they’ve never seen before. In the film, our hero takes on his toughest assignment yet for the I.I.I.I. (Institute for the Institution of Imagination and Inspiration, LLC): to cheer Gabby and Sebastian, a pair of siblings struggling with their move to a new town. Known for taking things too far, this could be this agent of chaos’s last chance to prove himself... or lose his magical hat!",
    "genre": "Family, Fantasy, Comedy, Animation",
+   "cast": [],
+   "director": "",
+   "cast_source": ""
+  },
+  {
+   "id": "112582",
+   "title": "THE ANGRY BIRDS MOVIE 3",
+   "url": "https://www.stationcinema.com/event/112582",
+   "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
+   "rating": "U",
+   "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
+   "runtime": 98,
+   "dates": [
+    "2026-12-24",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem. The previous two films together earned more than $500 million worldwide, proving the mischievous birds still have plenty of box-office firepower.",
+   "genre": "Animation",
    "cast": [],
    "director": "",
    "cast_source": ""
