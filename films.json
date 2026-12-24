@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T12:48:01+00:00",
+ "generated": "2026-12-24T06:20:40+00:00",
  "source": "https://www.stationcinema.com/whatson",
  "films": [
   {
@@ -11,7 +11,6 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
    "runtime": 151,
    "dates": [
-    "2026-12-23",
     "2026-12-24",
     "2026-12-27",
     "2026-12-28",
@@ -26,40 +25,6 @@
    "cast_source": ""
   },
   {
-   "id": "113257",
-   "title": "EBENEZER",
-   "url": "https://www.stationcinema.com/event/113257",
-   "poster": "https://www.stationcinema.com/customFilmImages/113257_0.jpg",
-   "rating": "12A",
-   "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
-   "runtime": 115,
-   "dates": [
-    "2026-12-23"
-   ],
-   "description": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen.",
-   "genre": "",
-   "cast": [],
-   "director": "",
-   "cast_source": ""
-  },
-  {
-   "id": "568",
-   "title": "Home Alone",
-   "url": "https://www.stationcinema.com/event/568",
-   "poster": "https://www.stationcinema.com/customFilmImages/568_0.jpg",
-   "rating": "PG",
-   "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
-   "runtime": 103,
-   "dates": [
-    "2026-12-23"
-   ],
-   "description": "ON SALE NOW - Home Alone is the highly successful and beloved family comedy about a young boy named Kevin (Macaulay Culkin) who is accidentally left behind when his family takes off for a vacation in France over the holiday season. Once he realizes they've left him \"home alone,\" he learns to fend for himself and, eventually has to protect his house against two bumbling burglars (Joe Pesci, Daniel Stern) who are planning to rob every house in Kevin's suburban Chicago neighborhood. Though the film's slapstick ending may be somewhat violent, Culkin's charming presence helped the film become one of the most successful ever at the time of its release.",
-   "genre": "Comedy",
-   "cast": [],
-   "director": "",
-   "cast_source": ""
-  },
-  {
    "id": "7323",
    "title": "It's a Wonderful Life",
    "url": "https://www.stationcinema.com/event/7323",
@@ -68,28 +33,10 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
    "runtime": 132,
    "dates": [
-    "2026-12-23",
     "2026-12-24"
    ],
    "description": "ON SALE NOW - Hollywood's best-loved star teams up with America's favourite director to create one of the world's most popular films. \"It's A Wonderful Life\" is the ultimate seasonal feel-good film. Starring the unforgettable James Stewart as George Bailey, the man who receives the greatest Christmas gift of all, and a superb ensemble cast including Donna Reed and Lionel Barrymore, this high-spirited Christmas tale is directed by the immortal Frank Capra and ranks as an all-time favourite of fans and critics alike. Christmas Eve Showings Only Applies: Don't forget our complimentary mince pies & sherry! The infamous annual Station Cinema Christmas Eve showings of 'It's A Wonderful Life'. This sells out each year so we always recommend booking in advance for Christmas Eve",
    "genre": "Comedy/Drama",
-   "cast": [],
-   "director": "",
-   "cast_source": ""
-  },
-  {
-   "id": "100429",
-   "title": "The Cat In The Hat",
-   "url": "https://www.stationcinema.com/event/100429",
-   "poster": "https://www.stationcinema.com/customFilmImages/100429_0.jpg",
-   "rating": "PG",
-   "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
-   "runtime": 113,
-   "dates": [
-    "2026-12-23"
-   ],
-   "description": "Meet the Cat In The Hat you don’t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme. Doing what he does best, the Cat – voiced by Bill Hader – spreads joy to kids in his hilarious, signature, and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they’ve never seen before. In the film, our hero takes on his toughest assignment yet for the I.I.I.I. (Institute for the Institution of Imagination and Inspiration, LLC): to cheer Gabby and Sebastian, a pair of siblings struggling with their move to a new town. Known for taking things too far, this could be this agent of chaos’s last chance to prove himself... or lose his magical hat!",
-   "genre": "Family, Fantasy, Comedy, Animation",
    "cast": [],
    "director": "",
    "cast_source": ""
