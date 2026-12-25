@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T06:20:40+00:00",
+ "generated": "2026-12-25T06:22:06+00:00",
  "source": "https://www.stationcinema.com/whatson",
  "films": [
   {
@@ -11,7 +11,6 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
    "runtime": 151,
    "dates": [
-    "2026-12-24",
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
@@ -20,62 +19,6 @@
    ],
    "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
    "genre": "Science Fiction, Action",
-   "cast": [],
-   "director": "",
-   "cast_source": ""
-  },
-  {
-   "id": "7323",
-   "title": "It's a Wonderful Life",
-   "url": "https://www.stationcinema.com/event/7323",
-   "poster": "https://www.stationcinema.com/customFilmImages/7323_0.jpg",
-   "rating": "U",
-   "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
-   "runtime": 132,
-   "dates": [
-    "2026-12-24"
-   ],
-   "description": "ON SALE NOW - Hollywood's best-loved star teams up with America's favourite director to create one of the world's most popular films. \"It's A Wonderful Life\" is the ultimate seasonal feel-good film. Starring the unforgettable James Stewart as George Bailey, the man who receives the greatest Christmas gift of all, and a superb ensemble cast including Donna Reed and Lionel Barrymore, this high-spirited Christmas tale is directed by the immortal Frank Capra and ranks as an all-time favourite of fans and critics alike. Christmas Eve Showings Only Applies: Don't forget our complimentary mince pies & sherry! The infamous annual Station Cinema Christmas Eve showings of 'It's A Wonderful Life'. This sells out each year so we always recommend booking in advance for Christmas Eve",
-   "genre": "Comedy/Drama",
-   "cast": [],
-   "director": "",
-   "cast_source": ""
-  },
-  {
-   "id": "112582",
-   "title": "THE ANGRY BIRDS MOVIE 3",
-   "url": "https://www.stationcinema.com/event/112582",
-   "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
-   "rating": "U",
-   "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
-   "runtime": 98,
-   "dates": [
-    "2026-12-24",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem. The previous two films together earned more than $500 million worldwide, proving the mischievous birds still have plenty of box-office firepower.",
-   "genre": "Animation",
-   "cast": [],
-   "director": "",
-   "cast_source": ""
-  },
-  {
-   "id": "63475",
-   "title": "The Polar Express: Pyjama Party",
-   "url": "https://www.stationcinema.com/event/63475",
-   "poster": "https://www.stationcinema.com/customFilmImages/63475_0.jpg",
-   "rating": "U",
-   "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
-   "runtime": 100,
-   "dates": [
-    "2026-12-24"
-   ],
-   "description": "ON SALE NOW - Join us for our annual Polar Express: Pyjama Party! (Each ticket includes a showing of the Polar Express which also comes with a Hot Chocolate & Bespoke Biscuit) and adults, yes Pyjama's are acceptable for you too! Directed by Robert Zemeckis and based on children's author Chris Van Allsburg's modern holiday classic of the same name, The Polar Express revolves around Billy (Hayden McFarland), who longs to believe in Santa Claus but finds it quite difficult to do so, what with his family's dogged insistence that all of it, from the North Pole, to the elves, to the man himself, is all just a myth. This all changes, however, on Christmas Eve, when a mysterious train visits Billy in the middle of the night, promising to take him and a group of other lucky children to the North Pole for a visit with Santa. The train's conductor (Tom Hanks) along with the other passengers help turn Billy's crisis in faith into a journey of self-discovery. A long-time fan of Van Allsburg's book, Hanks also helped produce the film.",
-   "genre": "Children's",
    "cast": [],
    "director": "",
    "cast_source": ""
@@ -118,6 +61,27 @@
    ],
    "description": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
    "genre": "Action, Adventure",
+   "cast": [],
+   "director": "",
+   "cast_source": ""
+  },
+  {
+   "id": "112582",
+   "title": "THE ANGRY BIRDS MOVIE 3",
+   "url": "https://www.stationcinema.com/event/112582",
+   "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
+   "rating": "U",
+   "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
+   "runtime": 98,
+   "dates": [
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem. The previous two films together earned more than $500 million worldwide, proving the mischievous birds still have plenty of box-office firepower.",
+   "genre": "Animation",
    "cast": [],
    "director": "",
    "cast_source": ""
