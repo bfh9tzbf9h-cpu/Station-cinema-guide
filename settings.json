@@ -1,5 +1,10 @@
 {
   "idle_minutes": 5,
   "seconds_per_film": 15,
+  "attract_minutes": 10,
+  "attract_seconds": 7,
+  "motion": "auto",
+  "season": "auto",
+  "live_keywords": ["live", "opera", "ballet", "RBO", "National Theatre", "Bolshoi", "encore"],
   "hidden_films": []
 }
