@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T06:12:14+00:00",
+ "generated": "2026-12-27T20:45:22+00:00",
  "source": "https://www.stationcinema.com/whatson",
  "films": [
   {
@@ -11,12 +11,33 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
    "runtime": 151,
    "dates": [
-    "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31"
    ],
+   "times": {
+    "2026-12-28": [
+     "12:00",
+     "15:45",
+     "19:00"
+    ],
+    "2026-12-29": [
+     "12:00",
+     "15:45",
+     "19:00"
+    ],
+    "2026-12-30": [
+     "12:00",
+     "15:45",
+     "19:00"
+    ],
+    "2026-12-31": [
+     "11:00",
+     "14:45"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
    "genre": "Science Fiction, Action",
    "cast": [],
@@ -32,12 +53,29 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
    "runtime": 140,
    "dates": [
-    "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31"
    ],
+   "times": {
+    "2026-12-28": [
+     "15:30",
+     "19:15"
+    ],
+    "2026-12-29": [
+     "15:30",
+     "19:15"
+    ],
+    "2026-12-30": [
+     "15:30",
+     "19:15"
+    ],
+    "2026-12-31": [
+     "15:00"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
    "genre": "Adventure, Science Fiction",
    "cast": [],
@@ -53,12 +91,33 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
    "runtime": 120,
    "dates": [
-    "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31"
    ],
+   "times": {
+    "2026-12-28": [
+     "12:30",
+     "15:45",
+     "19:30"
+    ],
+    "2026-12-29": [
+     "12:30",
+     "15:45",
+     "19:30"
+    ],
+    "2026-12-30": [
+     "12:30",
+     "15:45",
+     "19:30"
+    ],
+    "2026-12-31": [
+     "12:00",
+     "15:15"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
    "genre": "Action, Adventure",
    "cast": [],
@@ -74,12 +133,26 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
    "runtime": 98,
    "dates": [
-    "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31"
    ],
+   "times": {
+    "2026-12-28": [
+     "12:30"
+    ],
+    "2026-12-29": [
+     "12:30"
+    ],
+    "2026-12-30": [
+     "12:30"
+    ],
+    "2026-12-31": [
+     "12:15"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem. The previous two films together earned more than $500 million worldwide, proving the mischievous birds still have plenty of box-office firepower.",
    "genre": "Animation",
    "cast": [],
@@ -99,6 +172,18 @@
     "2027-01-28",
     "2027-02-04"
    ],
+   "times": {
+    "2027-01-19": [
+     "19:00"
+    ],
+    "2027-01-28": [
+     "19:00"
+    ],
+    "2027-02-04": [
+     "19:00"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "Pierre-Auguste Renoir is one of the world’s favourite artists, a founding member of the Impressionist movement and a constantly evolving artist. With exclusive access to the National Gallery’s new exciting show of the same name (3 October 2026 – 31 January 2027), Exhibition on Screen will bring Renoir’s world class works to cinema audiences. Be transported back to a Parisian summer of love through the eyes of a true visionary. An unmissable opportunity to fall in love with Renoir this winter.",
    "genre": "Live Performance",
    "cast": [],
@@ -116,6 +201,12 @@
    "dates": [
     "2027-02-03"
    ],
+   "times": {
+    "2027-02-03": [
+     "16:45"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "An earth in ruin. The twilight of the Gods. Deception leads to treachery, then devastation, when Siegfried is tricked into betraying Brünnhilde. Learning the truth of her beloved’s innocence, Brünnhilde at last returns the ring to the Rhinemaidens, before ordering that Valhalla be swallowed in flames. For the long-awaited finale of Wagner’s epic saga, director Barrie Kosky situates the rich apocalyptic drama in a contemporary world of dream-like turmoil. Antonio Pappano, Conductor Laureate of The Royal Opera, returns to take on the impassioned, otherworldly music – including Siegfried’s transporting Funeral March and Brünnhilde’s electrifying Immolation Scene. The brilliant cast is led by Elisabet Strid, Andreas Schager and Mika Kares, who together with the full forces of the Orchestra of the Royal Opera House and the Royal Opera Chorus bring opera’s greatest journey to its shattering end.",
    "genre": "",
    "cast": [],
@@ -133,6 +224,12 @@
    "dates": [
     "2027-02-05"
    ],
+   "times": {
+    "2027-02-05": [
+     "19:30"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "‘This isn't just theatre – it's theatrical magic’ - Andrew Palmer, Yorkshire Times A one-man in person theatre show based on the life of Titanic survivor, Edward Dorking.",
    "genre": "",
    "cast": [],
@@ -150,6 +247,12 @@
    "dates": [
     "2027-02-23"
    ],
+   "times": {
+    "2027-02-23": [
+     "18:45"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "Spurred on by a bet, two young men hatch a plan to test the fidelity of their girlfriends. What follows is a slippery game of seduction and power, the four lovers plunging into a dizzying world of shifting reality, where truth becomes increasingly unstable. Così fan tutte has lost none of its sting since it first scandalised audiences in 1790. In her Main Stage debut, Netia Jones, Associate Director of The Royal Opera, reimagines Mozart’s comedy of manners through a sharp contemporary lens, where 18th-century romantic trickery meets deeply satirical high-tech deceit. Taking on the roles of the lovers is an exciting young cast led by Louise Alder, Simone McIntosh, Mingjie Lei and Huw Montague Rendall, with Gerald Finley as their manipulative game-master Don Alfonso and Emily Pogorelc as Despina. Thomas Hengelbrock conducts, bringing out the exquisite melodies that underpin the provocative, and resolutely modern, themes at the heart of the opera.",
    "genre": "",
    "cast": [],
@@ -167,6 +270,12 @@
    "dates": [
     "2027-03-13"
    ],
+   "times": {
+    "2027-03-13": [
+     "19:30"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "In 2 x 1 hour minute sets with a 20 minute interval, The Fabs re-create the exciting LIVE onstage performances of the beat groups that played at Liverpool's 'world-famous' nightclub The Cavern in the 1960s. The club was in the cellars of an old warehouse building and witnessed appearances by The Beatles, The Rolling Stones, The Searchers, The Kinks and The Who.....to name just a few from a long list of iconic names!",
    "genre": "",
    "cast": [],
@@ -185,6 +294,15 @@
     "2027-03-23",
     "2027-03-28"
    ],
+   "times": {
+    "2027-03-23": [
+     "19:15"
+    ],
+    "2027-03-28": [
+     "14:00"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "At a garden party on a sunny afternoon, Alice is surprised to see her parents’ friend Lewis Carroll transform into a white rabbit. When she follows him down a rabbit hole, events become curiouser and curiouser…As Alice journeys through Wonderland, she encounters countless strange creatures. She’s swept off her feet by the charming Knave of Hearts, who’s on the run for stealing the tarts. Confusion piles upon confusion. Then Alice wakes with a start. Was it all a daydream? Christopher Wheeldon’s Alice’s Adventures in Wonderland burst onto the stage in 2011 in an explosion of colour, stage magic and inventive, sophisticated choreography. Joby Talbot’s score combines contemporary soundworlds with sweeping melodies that gesture to ballet scores of the 19th century. Bob Crowley’s wildly imaginative, eye-popping designs draw on everything from puppetry to projections to make Wonderland wonderfully real. The result shows The Royal Ballet at its best, bringing together world-class dance with enchanting family entertainment and ingenious music and design.",
    "genre": "",
    "cast": [],
@@ -202,6 +320,12 @@
    "dates": [
     "2027-03-24"
    ],
+   "times": {
+    "2027-03-24": [
+     "19:30"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "Music by Kevin Puts | Libretto by Mark Campbell This Pulitzer Prize-winning opera by Kevin Puts takes the audience directly to the battlefields of the Western Front with a star-studded cast, featuring soprano Elza van den Heever and tenors Ben Bliss and Rolando Villazón.",
    "genre": "",
    "cast": [],
@@ -219,6 +343,12 @@
    "dates": [
     "2027-03-27"
    ],
+   "times": {
+    "2027-03-27": [
+     "13:30"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "Wainwright archivist and author Chris Butterfield will explore the remarkable story behind Wainwright’s Coast to Coast Walk. This illustrated talk, along with rare film footage, examines how Wainwright devised his famous long-distance walking route and created the accompanying guidebook, A Coast to Coast Walk, first published by the Westmorland Gazette in 1973. It also explores why the route has become one of Britain’s best-loved long-distance walks, achieving National Trail status in 2026.",
    "genre": "Event will also include time for a Q&A",
    "cast": [],
@@ -236,6 +366,12 @@
    "dates": [
     "2027-04-07"
    ],
+   "times": {
+    "2027-04-07": [
+     "18:30"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "Music by Jules Massenet | Libretto by Henri Meilhac and Philippe Gille Superstar soprano Nadine Sierra takes on another alluring French heroine, the irresistible title character of Massenet’s passionate drama.",
    "genre": "",
    "cast": [],
@@ -254,6 +390,15 @@
     "2027-04-22",
     "2027-04-25"
    ],
+   "times": {
+    "2027-04-22": [
+     "19:15"
+    ],
+    "2027-04-25": [
+     "14:00"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "Princess Odette is bound by a curse, turned into a swan by the evil sorcerer Von Rothbart. The spell can only be broken by a pledge of eternal love. When she meets Prince Siegfried, he is immediately enamoured by her fragile beauty and pledges to free her. But freedom is not promised for Odette as Von Rothbart conspires to thwart the lovers’ plans. Liam Scarlett’s production for The Royal Ballet brings together Tchaikovsky’s towering score and John Macfarlane’s picturesque designs to create an enduring ballet spectacle of love, treachery and forgiveness.",
    "genre": "",
    "cast": [],
@@ -271,6 +416,12 @@
    "dates": [
     "2027-04-28"
    ],
+   "times": {
+    "2027-04-28": [
+     "19:00"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "Music by Giuseppe Verdi | Libretto by Arrigo Boito One of today’s leading dramatic tenors, Brian Jagde, takes on the tour-de-force title role of what many consider the ultimate Italian opera. Verdi’s monumental Shakespearean tragedy also features soprano Ailyn Pérez in her company role debut as the long-suffering Desdemona, alongside baritone Artur Rucinski as the sinister Iago.",
    "genre": "",
    "cast": [],
@@ -289,6 +440,15 @@
     "2027-05-05",
     "2027-05-09"
    ],
+   "times": {
+    "2027-05-05": [
+     "19:00"
+    ],
+    "2027-05-09": [
+     "14:00"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "Floria Tosca and Mario Cavaradossi live for each other and for their art. But when Cavaradossi helps an escaped prisoner, the lovers make a deadly enemy in the form of Baron Scarpia, Chief of Police. At the mercy of Scarpia’s twisted desires, Tosca is forced to make a horrific bargain: sleeping with the man she hates, in order to save the man she loves. Can she find a way out? Oliver Mears’s acclaimed production returns, setting Puccini’s operatic thriller in a contemporary, war-torn Rome. Daniel Oren conducts Aleksandra Kurzak, who returns to the title role, joined by Saimir Pirgu as Cavaradossi and Christopher Maltman as Baron Scarpia.",
    "genre": "",
    "cast": [],
@@ -308,6 +468,18 @@
     "2027-05-13",
     "2027-05-20"
    ],
+   "times": {
+    "2027-05-11": [
+     "19:00"
+    ],
+    "2027-05-13": [
+     "14:00"
+    ],
+    "2027-05-20": [
+     "19:00"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "To celebrate Tate Britain’s blockbuster Monet and Time exhibition, Exhibition on Screen is delighted to bring the iconic story of Claude Monet to cinema screens in May 2027. Details are still to be fully confirmed for this title, but this will be an unmissable opportunity for audiences to be dazzled by Monet’s spectacular and revolutionary use of light and colour and marvel at one of the world’s favourite artists.",
    "genre": "Live Performance",
    "cast": [],
@@ -325,6 +497,12 @@
    "dates": [
     "2027-05-27"
    ],
+   "times": {
+    "2027-05-27": [
+     "19:15"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "The Capulets and Montagues are sworn enemies. Yet it is love at first sight for Romeo Montague and Juliet Capulet when they meet each other at the Capulet ball, into which Romeo has snuck. The two fall in love and they profess their devotion to each other at Juliet’s balcony. They secretly get married. The stakes are raised for the young couple when Romeo avenges the death of his friend Mercutio who has been killed by Tybalt, Juliet’s cousin. For this, Romeo is exiled from Verona. Meanwhile, Juliet’s parents are forcing her to marry another suitor. In order to be together, Romeo and Juliet must risk it all.",
    "genre": "",
    "cast": [],
@@ -342,6 +520,12 @@
    "dates": [
     "2027-06-09"
    ],
+   "times": {
+    "2027-06-09": [
+     "17:00"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "A profound philosophical meditation on compassion and reconciliation, this transcendent rendering of a medieval knight’s heroic quest for the Holy Grail returns to the big screen in François Girard’s celebrated production.",
    "genre": "",
    "cast": [],
@@ -359,6 +543,12 @@
    "dates": [
     "2027-09-28"
    ],
+   "times": {
+    "2027-09-28": [
+     "19:30"
+    ]
+   },
+   "first_seen": "2000-01-01",
    "description": "With over a decade of professional experience demonstrating mediumship across the UK and Ireland, Calvin is known for his genuine approach, warm personality, and heartfelt evidence from loved ones in Spirit. He toured the UK as a guest medium with the late Colin Fry and has also worked alongside the late Derek Acorah—experiences that shaped his professionalism and compassionate delivery of messages from Spirit.",
    "genre": "",
    "cast": [],
