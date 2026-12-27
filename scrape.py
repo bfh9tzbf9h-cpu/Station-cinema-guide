@@ -480,12 +480,25 @@ def film_index(data):
                 e = films[f["id"]] = {
                     "id": f["id"], "title": f["title"], "url": f["url"], "poster": f["poster"],
                     "rating": f["rating"], "rating_img": f.get("rating_img", ""),
-                    "runtime": f["runtime"], "dates": [],
+                    "runtime": f["runtime"], "dates": [], "times": {},
                 }
                 order.append(f["id"])
             if d["date"] not in e["dates"]:
                 e["dates"].append(d["date"])
+            ts = sorted({t["time"] for t in f.get("times", []) if t.get("time")})
+            if ts:
+                e["times"][d["date"]] = ts
     return [films[i] for i in order]
+
+
+def mark_new(films, prev, today):
+    """first_seen date per film, so the guide can show a NEW badge for a week.
+    The very first run marks nothing as new."""
+    seen = {f["id"]: (f.get("first_seen") or "2000-01-01") for f in (prev or {}).get("films", [])}
+    first_run = not seen
+    for f in films:
+        f["first_seen"] = seen.get(f["id"]) or ("2000-01-01" if first_run else today)
+    print(f"New films this run: {sum(f['first_seen'] == today for f in films)}")
 
 
 def enrich(films, prev):
@@ -546,6 +559,7 @@ def main():
                 prev = json.load(fh)
         except Exception:
             pass
+        mark_new(films, prev, datetime.now(LONDON).date().isoformat())
         if "--file" not in sys.argv:   # film pages need the internet
             try:
                 enrich(films, prev)
