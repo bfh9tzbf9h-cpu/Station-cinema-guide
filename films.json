@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T06:27:06+00:00",
+ "generated": "2026-12-29T06:50:57+00:00",
  "source": "https://www.stationcinema.com/whatson",
  "films": [
   {
@@ -11,17 +11,13 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
    "runtime": 151,
    "dates": [
-    "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-02",
+    "2027-01-03"
    ],
    "times": {
-    "2026-12-28": [
-     "12:00",
-     "15:45",
-     "19:00"
-    ],
     "2026-12-29": [
      "12:00",
      "15:45",
@@ -35,6 +31,13 @@
     "2026-12-31": [
      "11:00",
      "14:45"
+    ],
+    "2027-01-02": [
+     "14:30",
+     "19:00"
+    ],
+    "2027-01-03": [
+     "13:00"
     ]
    },
    "first_seen": "2000-01-01",
@@ -53,16 +56,17 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
    "runtime": 140,
    "dates": [
-    "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07"
    ],
    "times": {
-    "2026-12-28": [
-     "15:30",
-     "19:15"
-    ],
     "2026-12-29": [
      "15:30",
      "19:15"
@@ -73,6 +77,26 @@
     ],
     "2026-12-31": [
      "15:00"
+    ],
+    "2027-01-02": [
+     "19:00"
+    ],
+    "2027-01-03": [
+     "17:00"
+    ],
+    "2027-01-04": [
+     "19:00"
+    ],
+    "2027-01-05": [
+     "14:00",
+     "19:00"
+    ],
+    "2027-01-06": [
+     "14:00",
+     "19:00"
+    ],
+    "2027-01-07": [
+     "14:30"
     ]
    },
    "first_seen": "2000-01-01",
@@ -91,17 +115,17 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
    "runtime": 120,
    "dates": [
-    "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07"
    ],
    "times": {
-    "2026-12-28": [
-     "12:30",
-     "15:45",
-     "19:30"
-    ],
     "2026-12-29": [
      "12:30",
      "15:45",
@@ -115,6 +139,26 @@
     "2026-12-31": [
      "12:00",
      "15:15"
+    ],
+    "2027-01-02": [
+     "13:00",
+     "16:15"
+    ],
+    "2027-01-03": [
+     "14:00"
+    ],
+    "2027-01-04": [
+     "13:00",
+     "16:15"
+    ],
+    "2027-01-05": [
+     "16:30"
+    ],
+    "2027-01-06": [
+     "16:15"
+    ],
+    "2027-01-07": [
+     "16:15"
     ]
    },
    "first_seen": "2000-01-01",
@@ -133,15 +177,14 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
    "runtime": 98,
    "dates": [
-    "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04"
    ],
    "times": {
-    "2026-12-28": [
-     "12:30"
-    ],
     "2026-12-29": [
      "12:30"
     ],
@@ -150,11 +193,143 @@
     ],
     "2026-12-31": [
      "12:15"
+    ],
+    "2027-01-02": [
+     "13:15"
+    ],
+    "2027-01-03": [
+     "14:15"
+    ],
+    "2027-01-04": [
+     "13:15"
     ]
    },
    "first_seen": "2000-01-01",
    "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem. The previous two films together earned more than $500 million worldwide, proving the mischievous birds still have plenty of box-office firepower.",
    "genre": "Animation",
+   "cast": [],
+   "director": "",
+   "cast_source": ""
+  },
+  {
+   "id": "116497",
+   "title": "Paper Tiger",
+   "url": "https://www.stationcinema.com/event/116497",
+   "poster": "https://www.stationcinema.com/customFilmImages/116497_0.jpg",
+   "rating": "15",
+   "rating_img": "https://www.stationcinema.com/ratings/UK/15sml.png",
+   "runtime": 115,
+   "dates": [
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07"
+   ],
+   "times": {
+    "2027-01-02": [
+     "16:00",
+     "19:30"
+    ],
+    "2027-01-03": [
+     "17:30"
+    ],
+    "2027-01-04": [
+     "16:00",
+     "19:30"
+    ],
+    "2027-01-05": [
+     "13:30",
+     "19:30"
+    ],
+    "2027-01-06": [
+     "13:00",
+     "19:30"
+    ],
+    "2027-01-07": [
+     "13:00",
+     "19:30"
+    ]
+   },
+   "first_seen": "2026-12-29",
+   "description": "In James Gray’s deeply felt and intense drama, two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafiya, family bonds begin to fray with life-altering consequences.",
+   "genre": "Crime, Drama",
+   "cast": [],
+   "director": "",
+   "cast_source": ""
+  },
+  {
+   "id": "117127",
+   "title": "La Bola Negra",
+   "url": "https://www.stationcinema.com/event/117127",
+   "poster": "https://www.stationcinema.com/customFilmImages/117127_0.jpg",
+   "rating": "15",
+   "rating_img": "https://www.stationcinema.com/ratings/UK/15sml.png",
+   "runtime": 159,
+   "dates": [
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07"
+   ],
+   "times": {
+    "2027-01-03": [
+     "16:45"
+    ],
+    "2027-01-04": [
+     "14:30"
+    ],
+    "2027-01-05": [
+     "18:30"
+    ],
+    "2027-01-06": [
+     "14:30"
+    ],
+    "2027-01-07": [
+     "14:00",
+     "19:00"
+    ]
+   },
+   "first_seen": "2026-12-29",
+   "description": "La Bola Negra is a bold tapestry spanning nearly a century of Spanish history, telling the story of three men whose lives are intimately connected through desire, pain, and love. Rich with Lorca's poetry, it is an intimate love story and a sweeping exploration of memory, inheritance, and queer history, honouring those whose lives and loves were too often forced into silence.",
+   "genre": "Drama, History, Musical, Romance, War",
+   "cast": [],
+   "director": "",
+   "cast_source": ""
+  },
+  {
+   "id": "117241",
+   "title": "Minotaur",
+   "url": "https://www.stationcinema.com/event/117241",
+   "poster": "https://www.stationcinema.com/customFilmImages/117241_0.jpg",
+   "rating": "15",
+   "rating_img": "https://www.stationcinema.com/ratings/UK/15sml.png",
+   "runtime": 141,
+   "dates": [
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07"
+   ],
+   "times": {
+    "2027-01-04": [
+     "19:15"
+    ],
+    "2027-01-05": [
+     "14:30"
+    ],
+    "2027-01-06": [
+     "18:30"
+    ],
+    "2027-01-07": [
+     "18:30"
+    ]
+   },
+   "first_seen": "2026-12-29",
+   "description": "An extramarital affair becomes emblematic of an entire country’s malaise in this long anticipated and painfully prescient film, set amidst the war on our doorstep. Russian businessman Gleb’s logistics company is failing as his workers are sloughed off to be fodder for the Ukrainian war. Meanwhile, his wife Galina keeps receiving phone calls and her face lights up at strange text messages… The personal is a microcosm for the political as this excoriating drama lays bare the corruption, brutality and paranoia inherent in Gleb’s society. Understated, inexorable and powerful, it wowed the critics at Cannes last Spring, where it won the Grand Prix.",
+   "genre": "Drama",
    "cast": [],
    "director": "",
    "cast_source": ""
