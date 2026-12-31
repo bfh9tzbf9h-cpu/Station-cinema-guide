@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:20:46+00:00",
+ "generated": "2026-12-31T06:23:36+00:00",
  "source": "https://www.stationcinema.com/whatson",
  "films": [
   {
@@ -11,17 +11,11 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
    "runtime": 151,
    "dates": [
-    "2026-12-30",
     "2026-12-31",
     "2027-01-02",
     "2027-01-03"
    ],
    "times": {
-    "2026-12-30": [
-     "12:00",
-     "15:45",
-     "19:00"
-    ],
     "2026-12-31": [
      "11:00",
      "14:45"
@@ -50,7 +44,6 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
    "runtime": 140,
    "dates": [
-    "2026-12-30",
     "2026-12-31",
     "2027-01-02",
     "2027-01-03",
@@ -60,10 +53,6 @@
     "2027-01-07"
    ],
    "times": {
-    "2026-12-30": [
-     "15:30",
-     "19:15"
-    ],
     "2026-12-31": [
      "15:00"
     ],
@@ -104,7 +93,6 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
    "runtime": 120,
    "dates": [
-    "2026-12-30",
     "2026-12-31",
     "2027-01-02",
     "2027-01-03",
@@ -114,11 +102,6 @@
     "2027-01-07"
    ],
    "times": {
-    "2026-12-30": [
-     "12:30",
-     "15:45",
-     "19:30"
-    ],
     "2026-12-31": [
      "12:00",
      "15:15"
@@ -160,16 +143,12 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
    "runtime": 98,
    "dates": [
-    "2026-12-30",
     "2026-12-31",
     "2027-01-02",
     "2027-01-03",
     "2027-01-04"
    ],
    "times": {
-    "2026-12-30": [
-     "12:30"
-    ],
     "2026-12-31": [
      "12:15"
     ],
@@ -272,7 +251,7 @@
     ]
    },
    "first_seen": "2026-12-29",
-   "description": "La Bola Negra is a bold tapestry spanning nearly a century of Spanish history, telling the story of three men whose lives are intimately connected through desire, pain, and love. Rich with Lorca's poetry, it is an intimate love story and a sweeping exploration of memory, inheritance, and queer history, honouring those whose lives and loves were too often forced into silence.",
+   "description": "La Bola Negra is a bold tapestry spanning nearly a century of Spanish history, telling the story of three men whose lives are intimately connected through desire, pain, and love. Rich with Lorca's poetry, it is an intimate love story and a sweeping exploration of memory, inheritance, and queer history, honouring those whose lives and loves were too often forced into silence. Spanish with English Subtitles",
    "genre": "Drama, History, Musical, Romance, War",
    "cast": [],
    "director": "",
