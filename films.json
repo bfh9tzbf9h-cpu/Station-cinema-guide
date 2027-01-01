@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T06:23:36+00:00",
+ "generated": "2027-01-01T06:23:37+00:00",
  "source": "https://www.stationcinema.com/whatson",
  "films": [
   {
@@ -11,15 +11,10 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
    "runtime": 151,
    "dates": [
-    "2026-12-31",
     "2027-01-02",
     "2027-01-03"
    ],
    "times": {
-    "2026-12-31": [
-     "11:00",
-     "14:45"
-    ],
     "2027-01-02": [
      "14:30",
      "19:00"
@@ -44,7 +39,6 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
    "runtime": 140,
    "dates": [
-    "2026-12-31",
     "2027-01-02",
     "2027-01-03",
     "2027-01-04",
@@ -53,9 +47,6 @@
     "2027-01-07"
    ],
    "times": {
-    "2026-12-31": [
-     "15:00"
-    ],
     "2027-01-02": [
      "19:00"
     ],
@@ -93,7 +84,6 @@
    "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
    "runtime": 120,
    "dates": [
-    "2026-12-31",
     "2027-01-02",
     "2027-01-03",
     "2027-01-04",
@@ -102,10 +92,6 @@
     "2027-01-07"
    ],
    "times": {
-    "2026-12-31": [
-     "12:00",
-     "15:15"
-    ],
     "2027-01-02": [
      "13:00",
      "16:15"
@@ -130,41 +116,6 @@
    "first_seen": "2000-01-01",
    "description": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
    "genre": "Action, Adventure",
-   "cast": [],
-   "director": "",
-   "cast_source": ""
-  },
-  {
-   "id": "112582",
-   "title": "THE ANGRY BIRDS MOVIE 3",
-   "url": "https://www.stationcinema.com/event/112582",
-   "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
-   "rating": "U",
-   "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
-   "runtime": 98,
-   "dates": [
-    "2026-12-31",
-    "2027-01-02",
-    "2027-01-03",
-    "2027-01-04"
-   ],
-   "times": {
-    "2026-12-31": [
-     "12:15"
-    ],
-    "2027-01-02": [
-     "13:15"
-    ],
-    "2027-01-03": [
-     "14:15"
-    ],
-    "2027-01-04": [
-     "13:15"
-    ]
-   },
-   "first_seen": "2000-01-01",
-   "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem. The previous two films together earned more than $500 million worldwide, proving the mischievous birds still have plenty of box-office firepower.",
-   "genre": "Animation",
    "cast": [],
    "director": "",
    "cast_source": ""
@@ -213,6 +164,37 @@
    "first_seen": "2026-12-29",
    "description": "In James Gray’s deeply felt and intense drama, two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafiya, family bonds begin to fray with life-altering consequences.",
    "genre": "Crime, Drama",
+   "cast": [],
+   "director": "",
+   "cast_source": ""
+  },
+  {
+   "id": "112582",
+   "title": "THE ANGRY BIRDS MOVIE 3",
+   "url": "https://www.stationcinema.com/event/112582",
+   "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
+   "rating": "U",
+   "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
+   "runtime": 98,
+   "dates": [
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04"
+   ],
+   "times": {
+    "2027-01-02": [
+     "13:15"
+    ],
+    "2027-01-03": [
+     "14:15"
+    ],
+    "2027-01-04": [
+     "13:15"
+    ]
+   },
+   "first_seen": "2000-01-01",
+   "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem. The previous two films together earned more than $500 million worldwide, proving the mischievous birds still have plenty of box-office firepower.",
+   "genre": "Animation",
    "cast": [],
    "director": "",
    "cast_source": ""
